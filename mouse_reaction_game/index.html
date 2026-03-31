@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reaction Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id = "distanceBox">0 px</div>
+
+    <div class="header">
+        <h3 class="Trials">Trials: <span id="trialCounter">0</span> </h3>
+        <h3 class="bestTime">Best time : <span id="bestTime">0</span> ms</h3>
+        
+        <h1 class="headerTitle">Mouse Reaction Game</h1>
+        <h3 class="AvgTime">Avg time : <span id="AvgTime">0</span> ms</h3>
+    </div>
+
+
+<div class="controls">
+
+    <div class="instructions">
+        <h6>
+            1. Choose a mode.<br>
+            2. Click the 'Ready' button. The <span style="color: rgb(55, 206, 55);">green button</span>, is your target.<br>
+            3. You may change it to <span style="color: rgb(201, 201, 8);">yellow</span> if you wish.
+        </h6>
+    </div>
+    
+    <button id="startBtn">Ready</button>
+    <button id = "store_to_csv" class="show_data">Store to CSV</button>
+    
+    <select  id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select>
+
+    <select  id="btnColor">
+        <option value="greenClr" style="background-color: green">Green</option>
+        <option value="yellowClr">Yellow</option>
+    </select>
+
+    <button id="resetBtn">Reset</button>
+
+</div>
+
+<div id="gameArea">
+
+    <button id="greenBtn" class="green">CLICK</button>
+    <button id="redBtn" class="red">DON'T CLICK</button>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
